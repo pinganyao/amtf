@@ -1,10 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.amtf.gr/</loc><lastmod>2026-09-06</lastmod></url>
-  <url><loc>https://www.amtf.gr/forum-2027</loc><lastmod>2026-09-06</lastmod></url>
-  <url><loc>https://www.amtf.gr/organising-team</loc><lastmod>2026-09-06</lastmod></url>
-  <url><loc>https://www.amtf.gr/about</loc><lastmod>2026-09-06</lastmod></url>
-  <url><loc>https://www.amtf.gr/forum-2025</loc><lastmod>2026-09-06</lastmod></url>
-  <url><loc>https://www.amtf.gr/gallery</loc><lastmod>2026-09-06</lastmod></url>
-  <url><loc>https://www.amtf.gr/contact</loc><lastmod>2026-09-06</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.amtf.gr/en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/el</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/en/forum-2027</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/forum-2027"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/forum-2027"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/forum-2027"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/el/forum-2027</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/forum-2027"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/forum-2027"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/forum-2027"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/en/organising-team</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/organising-team"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/organising-team"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/organising-team"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/el/organising-team</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/organising-team"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/organising-team"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/organising-team"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/about"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/about"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/el/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/about"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/about"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/en/forum-2025</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/forum-2025"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/forum-2025"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/forum-2025"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/el/forum-2025</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/forum-2025"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/forum-2025"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/forum-2025"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/en/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/gallery"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/el/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/gallery"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/contact"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.amtf.gr/el/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.amtf.gr/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.amtf.gr/el/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.amtf.gr/en/contact"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
 </urlset>

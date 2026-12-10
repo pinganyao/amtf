@@ -224,6 +224,18 @@ h1, h2, h3, h4, h5, h6,
         visibility: visible;
         transform: translate(-50%, 0);
     }
+
+    .nav-item--lang .nav-submenu {
+        inset-inline-start: auto;
+        inset-inline-end: 0;
+        min-width: 5.25rem;
+        transform: translateY(-0.4rem);
+    }
+
+    .nav-item--lang:hover .nav-submenu,
+    .nav-item--lang:focus-within .nav-submenu {
+        transform: translateY(0);
+    }
 }
 
 /* Hamburger toggle - hidden on desktop */
@@ -1065,6 +1077,57 @@ h1, h2, h3, h4, h5, h6,
 
     .nav-menu .nav-link--submenu[aria-expanded="true"]::after {
         transform: rotate(180deg);
+    }
+
+    .nav-item--lang {
+        padding-top: 1.15rem;
+    }
+
+    .nav-item--lang > .nav-link--submenu {
+        display: none;
+    }
+
+    .nav-item--lang .nav-submenu {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+    }
+
+    .nav-item--lang .nav-submenu li {
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .nav-item--lang .nav-submenu li + li::before {
+        content: "|";
+        margin-inline-end: 0.6rem;
+        color: var(--text-secondary);
+        opacity: 0.45;
+        font-family: var(--font-nav);
+        font-size: 0.9rem;
+        font-weight: 400;
+    }
+
+    .nav-item--lang .nav-submenu a {
+        display: inline-flex;
+        align-items: center;
+        width: auto;
+        min-height: 2.5rem;
+        padding: 0.25rem 0.1rem;
+        border-bottom: 0;
+        font-size: 0.95rem;
+        color: var(--text-secondary);
+    }
+
+    .nav-item--lang .nav-submenu a::after {
+        display: none;
+    }
+
+    .nav-item--lang .nav-submenu a.active,
+    .nav-item--lang .nav-submenu a:hover,
+    .nav-item--lang .nav-submenu a:focus-visible {
+        color: var(--accent);
+        background: transparent;
     }
 
     .event-card {
